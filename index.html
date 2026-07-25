@@ -44,9 +44,17 @@
           <h2>新着情報</h2>
         </div>
 
-        <div class="placeholder-content">
-          <p>新着情報を掲載予定です。</p>
-        </div>
+        <div class="news-item">
+		  <time class="news-date" datetime="2026-07-25">2026.07.25</time>
+
+		  <div class="news-content">
+		    <h3>Doi Labの開発を開始しました</h3>
+		    <p>
+		      趣味で制作したWebアプリやツール、開発記録などを公開する
+		      個人ポータルサイトとして、Doi Labの制作を開始しました。
+		    </p>
+		  </div>
+		</div>
       </div>
     </section>
 
@@ -57,15 +65,24 @@
           <h2>おすすめアプリ</h2>
         </div>
 
-        <div class="card-grid">
-          <article class="content-card">
-            <p class="card-label">Web App</p>
-            <h3>おすすめアプリを掲載予定</h3>
-            <p>
-              Doi Labで公開しているWebアプリの紹介を掲載します。
-            </p>
-          </article>
-        </div>
+		<div class="card-grid">
+		  <article class="content-card featured-card">
+		    <p class="card-label">Web App</p>
+
+		    <h3>麻雀点数計算トレーナー</h3>
+
+		    <p>
+		      麻雀の点数計算を、繰り返し楽しく練習できることを目指して
+		      制作したWebアプリです。
+		      役・符・翻の判断から、実戦に近い形式の問題まで練習できます。
+		    </p>
+
+		    <a class="card-link" href="pages/web-apps.html">
+		      詳しく見る
+		      <span aria-hidden="true">→</span>
+		    </a>
+		  </article>
+		</div>
       </div>
     </section>
 
@@ -76,27 +93,43 @@
           <h2>カテゴリから見る</h2>
         </div>
 
-        <div class="card-grid category-grid">
-          <article class="content-card">
-            <h3>Webアプリ</h3>
-            <p>趣味で制作したWebアプリやツールを紹介します。</p>
-          </article>
+		<div class="card-grid category-grid">
+		  <a class="content-card category-card" href="pages/web-apps.html">
+		    <h3>Webアプリ</h3>
+		    <p>趣味で制作したWebアプリやツールを紹介します。</p>
+		    <span class="category-link-text">
+		      一覧を見る
+		      <span aria-hidden="true">→</span>
+		    </span>
+		  </a>
 
-          <article class="content-card">
-            <h3>趣味</h3>
-            <p>麻雀をはじめとした趣味について紹介します。</p>
-          </article>
+		  <a class="content-card category-card" href="pages/hobbies.html">
+		    <h3>趣味</h3>
+		    <p>麻雀をはじめとした趣味について紹介します。</p>
+		    <span class="category-link-text">
+		      詳しく見る
+		      <span aria-hidden="true">→</span>
+		    </span>
+		  </a>
 
-          <article class="content-card">
-            <h3>開発</h3>
-            <p>制作記録や技術メモを掲載します。</p>
-          </article>
+		  <a class="content-card category-card" href="pages/development.html">
+		    <h3>開発</h3>
+		    <p>制作記録や技術メモを掲載します。</p>
+		    <span class="category-link-text">
+		      詳しく見る
+		      <span aria-hidden="true">→</span>
+		    </span>
+		  </a>
 
-          <article class="content-card">
-            <h3>About</h3>
-            <p>Doi Labについて紹介します。</p>
-          </article>
-        </div>
+		  <a class="content-card category-card" href="pages/about.html">
+		    <h3>About</h3>
+		    <p>Doi Labの目的や運営方針について紹介します。</p>
+		    <span class="category-link-text">
+		      詳しく見る
+		      <span aria-hidden="true">→</span>
+		    </span>
+		  </a>
+		</div>
       </div>
     </section>
   </main>
@@ -111,7 +144,13 @@
 
       <div class="footer-links">
         <a href="pages/development.html">開発</a>
-        <a href="#" aria-label="Doi LabのGitHub">GitHub</a>
+        <a
+		  href="https://github.com/doigoro-dev/doi-lab"
+		  target="_blank"
+		  rel="noopener noreferrer"
+		>
+		  GitHub
+		</a>
       </div>
     </div>
 
